@@ -1,0 +1,24 @@
+public class Main {
+    public static void main(String[] args) {
+        String str = "Hello World!";
+        
+        // Reversing a String using Character Arrays
+        char[] arr = str.toCharArray();
+        int left = 0;
+        int right = arr.length - 1;
+
+        while (left < right) {
+            char temp = arr[left];
+            arr[left] = arr[right];
+            arr[right] = temp;
+            left++;
+            right--;
+        }
+
+        System.out.println("Reversed string using character array: " + new String(arr));
+
+        // Reversing a String using StringBuilder
+        StringBuilder sb = new StringBuilder(str);
+        System.out.println("Reversed string using StringBuilder: " + sb.reverse());
+    }
+}
